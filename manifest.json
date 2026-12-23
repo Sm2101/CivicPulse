@@ -1,0 +1,13 @@
+{
+  "background_color": "#b53535",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Civic Pulse",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Civic Pulse",
+  "start_url": "/",
+  "theme_color": "#f0986f",
+  "id": "CivicPulse",
+  "description": "App For Reporting Civic Issues"
+}
